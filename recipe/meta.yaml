@@ -27,7 +27,7 @@ requirements:
     - {{ stdlib("c") }}
     - libtool  # [unix]
     - make  # [unix]
-    - pkg-config
+    - pkgconf
     - shellcheck
   host:
     - libnl  # [linux]
@@ -106,7 +106,7 @@ outputs:
         - {{ pin_subpackage("libfabric" ~ soversion, exact=True) }}
     test:
       requires:
-        - pkg-config
+        - pkgconf
       commands:
         - test -f $PREFIX/lib/libfabric${SHLIB_EXT}
         - test -f $PREFIX/include/rdma/fabric.h
