@@ -15,6 +15,6 @@ channel_targets:
 docker_image:
 - quay.io/condaforge/linux-anvil-aarch64:alma10
 rdma_core:
-- '65'
+- '66'
 target_platform:
 - linux-aarch64
